@@ -5,3 +5,5 @@ games/
 *.exe
 *.x86_64
 *.pck
+*.app/
+dist/

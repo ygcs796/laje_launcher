@@ -88,6 +88,14 @@ No editor, o script usa a raiz do projeto como pasta base. No executável export
 2. Copie o `games.json` e a pasta `games/` para a **mesma pasta** do executável exportado.
 3. Execute o `Launcher.exe`.
 
+### Exportado no macOS
+
+1. Instale os export templates (**Editor → Manage Export Templates**).
+2. Exporte pelo preset **macOS** . O resultado é `lajelauncher.app` na raiz do repositório.
+3. Deixe o `games.json` e a pasta `games/` **ao lado do `.app`** (não dentro dele).
+
+O `.app` recebe apenas assinatura ad-hoc e não é notarizado: em outro Mac, o Gatekeeper vai bloquear a primeira abertura.
+
 Para depurar erros no exportado, marque **Export With Debug** e use o executável `.console.exe`, que abre um terminal com os logs.
 
 ## 🛠️ Como funciona
