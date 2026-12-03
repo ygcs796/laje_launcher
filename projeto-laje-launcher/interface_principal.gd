@@ -9,6 +9,9 @@ func _ready():
 		base_dir = ProjectSettings.globalize_path("res://")  # teste no editor: JSON na raiz do projeto
 	else:
 		base_dir = OS.get_executable_path().get_base_dir()
+		if OS.has_feature("macos"):
+			# o executável fica em X.app/Contents/MacOS; o games.json fica ao lado do .app
+			base_dir = base_dir.path_join("../../..").simplify_path()
 
 	var json_path = base_dir.path_join("games.json")
 	if not FileAccess.file_exists(json_path):
